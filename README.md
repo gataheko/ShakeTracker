@@ -73,9 +73,6 @@ ShakeTracker/
 
 ---
 
-## Figma Design
-[Add your Figma link here]
-
 The screen mockup shows:
 - Screen 1: Home (accelerometer cards, Log button)
 - Screen 2: Log (reading history, Clear All)
